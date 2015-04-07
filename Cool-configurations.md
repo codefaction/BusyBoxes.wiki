@@ -2,6 +2,9 @@
 3 basic gliders in all possible direction types: 
 http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=HgO6wKceSjgpw7qQ7AKc2pRwU6
 
+medium glider:
+http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=HGAIM6
+
 slow glider: 
 http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=HAACkB6
 

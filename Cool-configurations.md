@@ -1,0 +1,15 @@
+
+3 basic gliders in all possible direction types: 
+http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=HgO6wKceSjgpw7qQ7AKc2pRwU6
+
+slow glider: 
+http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=HAACkB6
+
+slower glider:
+http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=vAgAU6
+
+conservation of momentum:
+http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=PgCCA8HDxoA6
+
+interaction (capture/emit):
+http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=fMs4-TmQYNE6

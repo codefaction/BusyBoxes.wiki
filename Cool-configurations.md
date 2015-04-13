@@ -34,3 +34,12 @@ http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=nHAaSjI6
 
 2D:
 http://codefaction.github.io/BusyBoxes/?dim=2&rule=rule2D3state&hash=XgR-AJQfACdCdIcScwdYVOH4BHCD4AzhTvDB4AC6
+
+straight through:
+http://codefaction.github.io/BusyBoxes/?dim=2&rule=rule2D3state&hash=fN8ASg-AIfgEcIB6
+
+deflection 45*:
+http://codefaction.github.io/BusyBoxes/?dim=2&rule=rule2D3state&hash=nN8ASg-AIvwCOEB6
+
+deflection 90*:
+http://codefaction.github.io/BusyBoxes/?dim=2&rule=rule2D3state&hash=nN8ASg-AInwCOEB6

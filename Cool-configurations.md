@@ -20,5 +20,8 @@ http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=PgCCA8HDxoA6
 interaction (capture/emit):
 http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=fMs4-TmQYNE6
 
+Dance of 3:
+http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=HNA6A4w6A4A4A6
+
 Dance of 4:
 http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=ngC6QwcYUIGDpDnA6

@@ -43,3 +43,6 @@ http://codefaction.github.io/BusyBoxes/?dim=2&rule=rule2D3state&hash=nN8ASg-AIvw
 
 deflection 90*:
 http://codefaction.github.io/BusyBoxes/?dim=2&rule=rule2D3state&hash=nN8ASg-AInwCOEB6
+
+3D rotating glider:
+http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=nHAcTDE6

@@ -25,3 +25,6 @@ http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=HNA6A4w6A4A4A6
 
 Dance of 4:
 http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=ngC6QwcYUIGDpDnA6
+
+dancing glider:
+http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=PBQgIcAA6

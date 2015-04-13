@@ -28,3 +28,6 @@ http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=ngC6QwcYUIGDpDnA6
 
 dancing glider:
 http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=PBQgIcAA6
+
+Dance in 3D:
+http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=nHAaSjI6

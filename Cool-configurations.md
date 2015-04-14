@@ -55,3 +55,6 @@ http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=HGg9.PO.nOfve.nOf
 
 Reminiscent of BusyBoxes
 http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=ngUgAjAWQEYCM4NKE6
+
+SERIOUSLY long cap/emit:
+http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=vgUgAjAYy4BGA3m-ALz99R6

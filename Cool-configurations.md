@@ -49,3 +49,6 @@ http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=nHAcTDE6
 
 Cap/Emit, particle style:
 http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=nBe.nnfz7n74HD38.AF5-9A6
+
+Naked cells:
+http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=HGg9.PO.nOfve.nOfv4O.n6

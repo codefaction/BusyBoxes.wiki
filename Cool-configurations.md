@@ -46,3 +46,6 @@ http://codefaction.github.io/BusyBoxes/?dim=2&rule=rule2D3state&hash=nN8ASg-AInw
 
 3D rotating glider:
 http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=nHAcTDE6
+
+Cap/Emit, particle style:
+http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=nBe.nnfz7n74HD38.AF5-9A6

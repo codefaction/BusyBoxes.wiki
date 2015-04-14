@@ -52,3 +52,5 @@ http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=nBe.nnfz7n74HD38.
 
 Naked cells:
 http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=HGg9.PO.nOfve.nOfv4O.n6
+
+Reminiscent of BusyBoxes

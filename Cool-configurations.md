@@ -61,3 +61,6 @@ http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=vgUgAjAYy4BGA3m-A
 
 Still Life:
 http://codefaction.github.io/BusyBoxes/?dim=2&rule=rule2D3state&hash=vgC-AJQfACdCX4BHCB6
+
+Strange orbit:
+http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=XByWcPB0IMRA6

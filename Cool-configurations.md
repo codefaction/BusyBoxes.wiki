@@ -11,6 +11,9 @@ http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=HAACkB6
 slower glider:
 http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=vAgAU6
 
+Two Blue:
+http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=fGcZwyPGcW6wgE6
+
 even slower (240 generations = move 1 diagonal cell)
 http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=HAIACkB6
 

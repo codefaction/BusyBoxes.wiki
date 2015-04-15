@@ -58,6 +58,7 @@ http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=ngUgAjAWQEYCM4NKE
 
 SERIOUSLY long cap/emit:
 http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=vgUgAjAYy4BGA3m-ALz99R6
+http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=fGcZwyPGcW6wgE6
 
 Still Life:
 http://codefaction.github.io/BusyBoxes/?dim=2&rule=rule2D3state&hash=vgC-AJQfACdCX4BHCB6

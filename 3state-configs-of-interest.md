@@ -27,7 +27,7 @@ Dance of 3:
 http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=HNA6A4w6A4A4A6
 
 Dance of 4:
-http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=ngC6QwcYUIGDpDnA6
+http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=ngC6QwcYUIGDpDnhttp://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=vNAcFZhU6A6
 
 dancing glider:
 http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=PBQgIcAA6
@@ -56,7 +56,7 @@ http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=nBe.nnfz7n74HD38.
 Naked cells:
 http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=HGg9.PO.nOfve.nOfv4O.n6
 
-Reminiscent of BusyBoxes
+Reminiscent of BusyBoxeshttp://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=vNAcFZhU6
 http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=ngUgAjAWQEYCM4NKE6
 
 SERIOUSLY long cap/emit:
@@ -71,3 +71,6 @@ http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=XByWcPB0IMRA6
 
 5 cell period > 1000:
 http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=vNAcNJhU6
+
+Strange quasi-orbit:
+http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=vNAcFZhU6

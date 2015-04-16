@@ -74,3 +74,4 @@ http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=vNAcNJhU6
 
 Strange quasi-orbit:
 http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=vNAcFZhU6
+http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=vNABdJhV6

@@ -68,3 +68,6 @@ http://codefaction.github.io/BusyBoxes/?dim=2&rule=rule2D3state&hash=vgC-AJQfACd
 
 Strange orbit:
 http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=XByWcPB0IMRA6
+
+5 cell period > 1000:
+http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=vNAcNJhU6

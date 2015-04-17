@@ -78,3 +78,6 @@ http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=vNABdJhV6
 
 move cell:
 http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=XH3dnYQzBa
+
+Cage:
+http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=vihgbp6Q6Q5Q4Th-ARwgeAI4e0OkOUOHp-AXaHSHKHCcPaHSHKHCcPaHSHKHCcPaHSHKHDydvS9PSHSHKHCcPwCDwBHD8Ag8ARw9odIcocPD8Au0OkOUOE4e0OkOUOE4e0OkOUOE4e0OkOUOGHQQ6

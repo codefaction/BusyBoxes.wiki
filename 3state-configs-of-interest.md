@@ -108,3 +108,6 @@ http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=HH39nYhOA6
 
 Orbital:
 http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=XMGeBp0Xg6B6
+
+Glider 1/18:
+http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=XH0BwBAxA6

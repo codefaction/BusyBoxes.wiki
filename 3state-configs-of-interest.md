@@ -90,3 +90,6 @@ http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=nNA6DcodBuAvAG6
 
 Prolonged interaction:
 http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&science&size=50&hash=HgCngM8Bmz0.Aj4Hc.gJ8Bs8BfgM2en4EfA7n8BPgN7
+
+Drunken sailor:
+http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=XHxiN4ngZAb

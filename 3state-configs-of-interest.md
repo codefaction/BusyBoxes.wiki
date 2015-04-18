@@ -81,3 +81,9 @@ http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=XH3dnYQzBa
 
 Cage:
 http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=vihgbp6Q6Q5Q4Th-ARwgeAI4e0OkOUOHp-AXaHSHKHCcPaHSHKHCcPaHSHKHCcPaHSHKHDydvS9PSHSHKHCcPwCDwBHD8Ag8ARw9odIcocPD8Au0OkOUOE4e0OkOUOE4e0OkOUOE4e0OkOUOGHQQ6
+
+Disturbed dance:
+http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=XgCgdAYOUOgOkOQOAA6
+
+Extremely slow dancing glider (780 steps = moves 2 cells on 2 axes)
+http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=nNA6DcodBuAvAG6

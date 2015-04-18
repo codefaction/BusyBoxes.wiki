@@ -87,3 +87,6 @@ http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=XgCgdAYOUOgOkOQOA
 
 Extremely slow dancing glider (780 steps = moves 2 cells on 2 axes)
 http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=nNA6DcodBuAvAG6
+
+Prolonged interaction:
+http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&science&size=50&hash=HgCngM8Bmz0.Aj4Hc.gJ8Bs8BfgM2en4EfA7n8BPgN7

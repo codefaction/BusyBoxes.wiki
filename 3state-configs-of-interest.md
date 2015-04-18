@@ -93,3 +93,6 @@ http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&science&size=50&hash=H
 
 Drunken sailor:
 http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=XHxiN4ngZAb
+
+Particle interaction:
+http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=vHz8.PAxSyA6

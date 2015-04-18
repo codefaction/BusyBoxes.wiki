@@ -111,3 +111,6 @@ http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=XMGeBp0Xg6B6
 
 Glider 1/18:
 http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=XH0BwBAxA6
+
+4-cell glider 1/228!:
+http://codefaction.github.io/BusyBoxes/?science&rule=rule3D3state&hash=XB0RwgjA6

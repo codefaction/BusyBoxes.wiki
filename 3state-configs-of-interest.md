@@ -105,3 +105,6 @@ http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=XGSoIsB6
 
 Move and return:
 http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=HH39nYhOA6
+
+Orbital:
+http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=XMGeBp0Xg6B6

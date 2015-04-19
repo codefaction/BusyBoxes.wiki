@@ -126,4 +126,4 @@ http://codefaction.github.io/BusyBoxes/?dim=2&rule=rule2D3state&hash=hBwg8BqYB9
 
 Insane oribital, haven't caught the repeat yet:
 http://codefaction.github.io/BusyBoxes/?dim=2&science&rule=rule2D3state&hash=fgL6BBxOIEEiA9
-http://codefaction.github.io/BusyBoxes/?dim=2&science&size=32&rule=rule2D3state&hash=ngLg0AeAiCRA9
+file:///home/dbm/bench/busyboxesCF/index.html?dim=2&science&size=32&rule=rule2D3state&hash=HgLg0QaZCmB6

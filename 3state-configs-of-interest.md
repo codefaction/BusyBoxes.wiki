@@ -129,3 +129,6 @@ http://codefaction.github.io/BusyBoxes/?dim=2&science&rule=rule2D3state&hash=HgL
 
 Snakey 2D glider 5/150:
 http://codefaction.github.io/BusyBoxes/?dim=2&size=60&rule=rule2D3state&hash=ngOgBwAw64HAVEB6
+
+Unstable dance:
+http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=PgC6k4twPTLwbqDjnAdOeCA6

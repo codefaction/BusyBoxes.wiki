@@ -127,8 +127,9 @@ http://codefaction.github.io/BusyBoxes/?dim=2&rule=rule2D3state&hash=hBwg8BqYB9
 Insane oribital, haven't caught the repeat yet: (87384)
 http://codefaction.github.io/BusyBoxes/?dim=2&science&rule=rule2D3state&hash=HgLg0QaZCmB6
 
-Snakey 2D glider 5/150:
-http://codefaction.github.io/BusyBoxes/?dim=2&size=60&rule=rule2D3state&hash=ngOgBwAw64HAVEB6
+Snakey 2D glider 6/150:
+http://codefaction.github.io/BusyBoxes/?dim=2&size=60&rule=rule2D3state&hash=XgO6TBIWBykCJUA6
+http://codefaction.github.io/BusyBoxes/?dim=2&size=60&rule=rule2D3state&hash=fgOxgkLA4yBEqA6
 
 Unstable dance:
 http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=PgC6k4twPTLwbqDjnAdOeCA6

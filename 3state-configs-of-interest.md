@@ -151,5 +151,8 @@ http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=PgC6k4twPTLwbqDjn
 1/66:
 http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=HHAVA6
 
+2,2,2/192:
+http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&science&hash=nHL0ScEegOA6
+
 Orbit 408:
 http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=XGBSUEA6

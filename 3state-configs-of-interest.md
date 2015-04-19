@@ -123,3 +123,6 @@ http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=fH0Ow9BoF6
 
 Very impressive wide-ranging dance, eventually repeats:
 http://codefaction.github.io/BusyBoxes/?dim=2&rule=rule2D3state&hash=hBwg8BqYB9
+
+Insane oribital, haven't caught the repeat yet:
+http://codefaction.github.io/BusyBoxes/?dim=2&science&rule=rule2D3state&hash=fgL6BBxOIEEiA9

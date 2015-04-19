@@ -143,3 +143,6 @@ http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=HHAVA6
 
 Orbit 408:
 http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=XGBSUEA6
+
+A dance spectacular:
+ngUhoHQASFgcxAiVA6

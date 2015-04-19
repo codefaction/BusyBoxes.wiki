@@ -56,7 +56,8 @@ http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=nBe.nnfz7n74HD38.
 Naked cells:
 http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=HGg9.PO.nOfve.nOfv4O.n6
 
-Reminiscent of BusyBoxeshttp://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=vNAcFZhU6
+Reminiscent of BusyBoxes:
+http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=vNAcFZhU6  
 http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=ngUgAjAWQEYCM4NKE6
 
 SERIOUSLY long cap/emit:

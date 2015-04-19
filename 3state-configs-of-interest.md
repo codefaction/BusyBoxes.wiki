@@ -129,7 +129,9 @@ http://codefaction.github.io/BusyBoxes/?dim=2&science&rule=rule2D3state&hash=HgL
 
 Snakey 2D glider 6/150:
 http://codefaction.github.io/BusyBoxes/?dim=2&size=60&rule=rule2D3state&hash=XgO6TBIWBykCJUA6  
-http://codefaction.github.io/BusyBoxes/?dim=2&size=60&rule=rule2D3state&hash=fgOxgkLA4yBEqA6  
+http://codefaction.github.io/BusyBoxes/?dim=2&size=60&rule=rule2D3state&hash=fgOxgkLA4yBEqA6
+11/888 diagonal:
+http://codefaction.github.io/BusyBoxes/?dim=2&size=60&science&rule=rule2D3state&hash=XgO6SBIWBymCJUA6  
 REPEAT:  
 http://codefaction.github.io/BusyBoxes/?dim=2&size=60&rule=rule2D3state&hash=XgO6DBIWByECJUA6  
 WTF? 1/509!!! (red/blue swap; real repeat at 1018, 2 cell translation)  
@@ -138,6 +140,7 @@ A dance spectacular: (24/89860!)
 http://codefaction.github.io/BusyBoxes/?dim=2&size=100&science&rule=rule2D3state&hash=HgU5zIcABEqHwBBBIE6 
 
 more crazy 2d gliders:  
+http://codefaction.github.io/BusyBoxes/?dim=2&size=60&science&rule=rule2D3state&hash=vgOhAYIPCdIRKQ6
 
 Unstable dance:
 http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=PgC6k4twPTLwbqDjnAdOeCA6

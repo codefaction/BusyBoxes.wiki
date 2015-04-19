@@ -132,3 +132,9 @@ http://codefaction.github.io/BusyBoxes/?dim=2&size=60&rule=rule2D3state&hash=ngO
 
 Unstable dance:
 http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=PgC6k4twPTLwbqDjnAdOeCA6
+
+1/66:
+http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=HHAVA6
+
+Orbit 408:
+http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=XGBSUEA6

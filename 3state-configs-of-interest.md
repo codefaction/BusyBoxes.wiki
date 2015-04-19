@@ -137,6 +137,8 @@ http://codefaction.github.io/BusyBoxes/?dim=2&size=60&rule=rule2D3state&hash=fgO
 A dance spectacular: (24/89860!)  
 http://codefaction.github.io/BusyBoxes/?dim=2&size=100&science&rule=rule2D3state&hash=HgU5zIcABEqHwBBBIE6 
 
+more crazy 2d gliders:  
+
 Unstable dance:
 http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=PgC6k4twPTLwbqDjnAdOeCA6
 

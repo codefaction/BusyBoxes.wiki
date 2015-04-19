@@ -134,7 +134,8 @@ REPEAT:
 http://codefaction.github.io/BusyBoxes/?dim=2&size=60&rule=rule2D3state&hash=XgO6DBIWByECJUA6
 WTF? 1/509!!! (red/blue swap; real repeat at 1018, 2 cell translation)
 http://codefaction.github.io/BusyBoxes/?dim=2&size=60&rule=rule2D3state&hash=fgOhgkLA4iBEqA6
-
+A dance spectacular: (24/89860!)
+http://codefaction.github.io/BusyBoxes/?dim=2&size=60&rule=rule2D3state&hash=ngUhoHQASFgcxAiVA6
 Unstable dance:
 http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=PgC6k4twPTLwbqDjnAdOeCA6
 
@@ -143,6 +144,3 @@ http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=HHAVA6
 
 Orbit 408:
 http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=XGBSUEA6
-
-A dance spectacular: (24/89860!)
-http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=ngUhoHQASFgcxAiVA6

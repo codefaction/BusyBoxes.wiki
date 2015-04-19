@@ -114,3 +114,12 @@ http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=XH0BwBAxA6
 
 4-cell glider 1/228!:
 http://codefaction.github.io/BusyBoxes/?science&rule=rule3D3state&hash=XB0RwgjA6
+
+Turn it upside down:
+http://codefaction.github.io/BusyBoxes/?science&rule=rule3D3state&hash=HN0yjOfr3QvL1wk6
+
+Strange brew glider 1/33:
+http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=fH0Ow9BoF6
+
+Very impressive wide-ranging dance, eventually repeats:
+http://codefaction.github.io/BusyBoxes/?dim=2&rule=rule2D3state&hash=hBwg8BqYB9

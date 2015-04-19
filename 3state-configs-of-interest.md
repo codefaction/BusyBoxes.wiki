@@ -141,6 +141,7 @@ http://codefaction.github.io/BusyBoxes/?dim=2&size=100&science&rule=rule2D3state
 
 more crazy 2d gliders:  
 http://codefaction.github.io/BusyBoxes/?dim=2&size=60&science&rule=rule2D3state&hash=vgOhAYIPCdIRKQ6
+http://codefaction.github.io/BusyBoxes/?dim=2&size=60&science&rule=rule2D3state&hash=PgOhAYWBxHSESoA6
 
 Unstable dance:
 http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=PgC6k4twPTLwbqDjnAdOeCA6

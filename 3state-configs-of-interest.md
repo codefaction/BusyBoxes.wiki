@@ -10,6 +10,9 @@ http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=HgO6wKceSjgpw7qQ7
 medium glider (-1,1,18)  
 http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=HGAIM6
 
+4 cells (-1,1,24)  
+http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=PGAUQKA6
+
 slow glider: 
 http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=HAACkB6
 
@@ -166,3 +169,6 @@ http://codefaction.github.io/BusyBoxes/?dim=2&size=60&science&rule=rule2D3state&
 
 10,0,-10/21688
 http://codefaction.github.io/BusyBoxes/?dim=2&size=110&science&rule=rule2D3state&hash=HgOxAgcMCHUE4TjQ6
+
+Flirtation  
+http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=XH0cHBIdLwFOPo6B6

@@ -172,3 +172,9 @@ http://codefaction.github.io/BusyBoxes/?dim=2&size=110&science&rule=rule2D3state
 
 Flirtation  
 http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=XH0cHBIdLwFOPo6B6
+
+Orbit (690)  
+http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=HNrOhuTos6
+
+Mad cycle 4-cell (3756?)
+http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=HHrOhvRZ016

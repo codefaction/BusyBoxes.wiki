@@ -1,8 +1,13 @@
+basic (2,2,2/6):  
+http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=vGAQ6
+
+1,0,1/6:  
+http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=PGAUQKA6
 
 3 basic gliders in all possible direction types: 
 http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=HgO6wKceSjgpw7qQ7AKc2pRwU6
 
-medium glider:
+medium glider (-1,1,18)  
 http://codefaction.github.io/BusyBoxes/?rule=rule3D3state&hash=HGAIM6
 
 slow glider: 

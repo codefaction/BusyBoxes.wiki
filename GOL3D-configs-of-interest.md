@@ -1,5 +1,14 @@
 most of these use 1,3,5 rule (5 to be born, 1-3 to survive)
 
+glider:  
+http://codefaction.github.io/BusyBoxes/?rule=gol3DRule&size=50&hash=nga7wBHBwD0BwDgZ0YOA4OgOAa
+
+puffer:  
+http://codefaction.github.io/BusyBoxes/?rule=gol3DRule&size=50&hash=ngs7wBGDAsDh0BHBwD0BwDgZ0YOA4OgOA8
+
+crapper:  
+http://codefaction.github.io/BusyBoxes/?rule=gol3DRule&size=50&hash=XhN70BBCgj1ghR6As0FHAgjp0HFEEcHAPQHAOBnRg4Dg6A4A8
+
 
 1,3,5:
 

@@ -9,6 +9,9 @@ http://codefaction.github.io/BusyBoxes/?rule=gol3DRule&size=50&hash=ngs7wBGDAsDh
 crapper:  
 http://codefaction.github.io/BusyBoxes/?rule=gol3DRule&size=50&hash=XhN70BBCgj1ghR6As0FHAgjp0HFEEcHAPQHAOBnRg4Dg6A4A8
 
+chaos seed:  
+http://codefaction.github.io/BusyBoxes/?rule=gol3DRule&size=50&hash=fh0kCQIFLAThgSdSCCTAglB6A4JNwRIAlwdIcQ4OAvS9NBBJ0BwFwI4KCzrLwBmAE6
+
 
 1,3,5:
 

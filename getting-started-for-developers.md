@@ -1,9 +1,9 @@
-##Download the code:
+###Download the code:
 
     git clone git@github.com:codefaction/BusyBoxes.git
 then cd to BusyBoxes.
 
-#Run locally
+###Run locally
 
 to run, just point your browser at index.html, typically like:
 
@@ -11,7 +11,7 @@ to run, just point your browser at index.html, typically like:
 
 in the address bar.
 
-#add a new rule:
+###add a new rule:
 
 create new file in js/rules
 
